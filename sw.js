@@ -1,4 +1,4 @@
-const CACHE_NAME = 'selcuklu-akademi-portal-v5';
+const CACHE_NAME = 'selcuklu-akademi-portal-v6';
 const PORTAL_ASSETS = [
   './',
   './index.html',
