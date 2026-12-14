@@ -1,7 +1,7 @@
 {
-  "name": "Selçuklu Akademi — Dijital Eğitim Portalı",
-  "short_name": "Selçuklu Akademi",
-  "description": "Hasbî Eğitim Faaliyetleri — Açık Lise ve Açıköğretim Uyumlu Bağımsız Dijital Çalışma Atölyeleri",
+  "name": "Selçuklu Dijital — Dijital Çalışma Araçları",
+  "short_name": "Selçuklu Dijital",
+  "description": "Hasbî Dijital Araçlar — Açık Lise ve Açıköğretim Uyumlu Bağımsız Dijital Çalışma Araçları",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

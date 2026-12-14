@@ -172,7 +172,7 @@
       void soonTile.offsetWidth;
       soonTile.classList.add('is-wiggling');
       spawnRipple(soonTile, e.clientX, e.clientY);
-      showToast('Yeni dijital eğitim atölyemiz çok yakında burada!');
+      showToast('Yeni dijital çalışma aracımız çok yakında burada!');
     });
   }
 
@@ -214,7 +214,7 @@
 
   window.addEventListener('appinstalled', () => {
     if (installBtn) installBtn.classList.add('hidden');
-    showToast('Selçuklu Akademi cihazınıza eklendi!');
+    showToast('Selçuklu Dijital cihazınıza eklendi!');
   });
 
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
