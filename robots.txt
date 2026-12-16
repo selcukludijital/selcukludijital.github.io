@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://selcukludijital.com/sitemap.xml
